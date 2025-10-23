@@ -1,0 +1,116 @@
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background: linear-gradient(135deg, #6a0dad, #a864f7);
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    display: flex;
+}
+.todo-container {
+    background: white;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.8);
+    width: 100%;
+    max-width: 400px;
+    width: 350px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+h2 {
+    color: #6a0dad;
+    margin-bottom: 15px;
+    font-size: 2rem;
+}
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 6px;
+    border: 2px solid #ccc;
+    font-size: 14px;
+}
+input:focus {
+    border-color: brown;
+    outline: none;
+}
+button {
+    background-color: #6a0dad;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 12px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+button:hover {
+    background-color: #4b0082;
+}
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+li {
+    background-color: #f4f0ff;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+li.completed {
+    text-decoration: line-through;
+    color: gray;
+    background-color: #d3d3d3;
+}
+li button {
+    background-color: crimson;
+    padding: 5px 8px;
+}
+li button:hover {
+    background-color: darkred;
+}
+.clear-btn {
+    margin-top: 10px;
+    background-color: #444;
+}
+.clear-btn:hover {
+    background-color: #222;
+}
+@media (max-width: 480px) {
+    .todo-container {
+        padding: 20px;
+        max-width: 100%;
+    }
+    .input-section {
+        flex-direction: column;
+        gap: 8px;
+    }
+    input {
+        font-size: 15px;
+        padding: 12px;
+    }
+    button {
+        font-size: 15px;
+        padding: 12px;
+    }
+    li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    li button {
+        align-self: end;
+        margin-top: 5px;
+    }
+    h2 {
+        font-size: 1.2rem;
+    }
+}

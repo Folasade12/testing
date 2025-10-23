@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentence Formatter</title>
+    <link rel="stylesheet" href="day2.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sentence Formatter & Analyzer</h1>
+        <textarea name="sentence" id="sentence" placeholder="Type your sentence here..."></textarea>
+        <button id="analyzeBtn">Analyze</button>
+        <div class="result">
+            <p> <strong>Formatted:</strong> <span id="formatted"></span></p>
+            <p> <strong>Word Count:</strong> <span id="wordCount"></span></p>
+            <p> <strong>Character Count:</strong> <span id="charCount"></span></p>
+            <p> <strong>Reversed:</strong> <span id="reversed"></span></p>
+            <p> <strong>Love Check:</strong> <span id="loveCheck"></span></p>
+        </div>
+    </div> <hr>
+    <div class="container1">
+    <h2>Student Result Checker</h2>
+    <p>Enter your name and score below:</p>
+    <input type="text" id="studentName" placeholder="Enter your name"> <br>
+    <input type="number" id="studentScore" placeholder="Enter your score"> <br>
+    <button onclick="checkResult()">Check Result</button>
+    <div id="output"></div>
+</div>
+    <script src="day2.js"></script>
+</body>
+</html>
